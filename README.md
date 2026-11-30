@@ -19,9 +19,9 @@ This repository contains code from winning competitors in the [Trace the Ace](ht
 
 Place | Team or User | Public Score | Private Score | Summary of Model
 --- | --- | ---   | ---   | ---
-1 | appleswim (LCBOB and KayX) | 0.5945 | 0.5924 | Combined a fine-tuned Qwen3-8B that parses the full transcript with an XGBoost model trained on 177 hand-crafted features describing tutor moves and student signals
-2 | MPWARE | 0.5991 | 0.5947 | Combined a TF-IDF/LightGBM baseline, a 172-feature LightGBM model, and three fine-tuned Qwen readers using logistic regression to learn how much weight to give each model's predictions
-3 | Team Chicken (chicken and nicholaschuawork) | 0.5964 | 0.5928 | Blended a fine-tuned Qwen3.5-9B that reads the full transcript with logistic regression on 34 features, including correctness judgments for each student response from a fine-tuned Qwen3.5-2B judge
+1 | appleswim (LCBOB and KayX) | 0.5945 | 0.5924 | Combined a fine-tuned Qwen3-8B that parses the full transcript with an XGBoost model trained on 177 hand-crafted features describing tutor moves and student signals ([Solution write-up](https://github.com/drivendataorg/trace-the-ace/blob/main/1st%20Place/reports/Solution%20write-up.pdf))
+2 | MPWARE | 0.5991 | 0.5947 | Combined a TF-IDF/LightGBM baseline, a 172-feature LightGBM model, and three fine-tuned Qwen readers using logistic regression to learn how much weight to give each model's predictions ([Solution write-up](https://github.com/drivendataorg/trace-the-ace/blob/main/2nd%20Place/reports/Solution%20write-up.pdf))
+3 | Team Chicken (chicken and nicholaschuawork) | 0.5964 | 0.5928 | Blended a fine-tuned Qwen3.5-9B that reads the full transcript with logistic regression on 34 features, including correctness judgments for each student response from a fine-tuned Qwen3.5-2B judge ([Solution write-up](https://github.com/drivendataorg/trace-the-ace/blob/main/3rd%20Place/reports/Solution%20write-up.pdf))
 
 All winners were chosen based on a combination of leaderboard performance and solution write-up.
 
